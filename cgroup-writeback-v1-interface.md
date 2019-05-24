@@ -3,7 +3,7 @@
 
 Aliyun Linux Kernel 在 alk-release-12 版本（内核版本 `4.19.36-12.al7.x86_64`）开始支持 cgroup writeback v1. 即用户在使用 cgroup v1 接口时，也可以对 buffer IO 进行限速。
 
-该功能默认关闭，用户需显式在 grub 里添加 **cgwb_v1 **字段方可开启。
+该功能默认关闭，用户需显式在 grub 里添加 **cgwb_v1** 字段方可开启。
 
 ```bash
 sudo grubby --update-kernel="/boot/vmlinuz-4.19.36-12.al7.x86_64" --args="cgwb_v1"
