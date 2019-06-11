@@ -110,6 +110,8 @@ cloud-localds seed.img user-data meta-data
 
 # 3. 启动虚拟机
 
+我们假设您已经在自己的宿主机系统上创建了一个 KVM 虚拟机，并指定系统镜像为第一步下载的 qcow2 镜像。鉴于宿主机系统的多样性，本文暂不赘述 KVM 虚拟机创建过程。下文将介绍如何将生成的 seed 镜像添加到原有的虚拟机配置中，并启动虚拟机。
+
 如果您使用图形界面创建或启动 KVM 虚拟机，建议您添加一个虚拟磁盘文件，将 seed 镜像包含到虚拟机配置中，并启动虚拟机；
 
 如果您使用命令行，且使用 Libvirt XML 配置，您需要在 XML 中添加下列配置：
@@ -129,7 +131,6 @@ cloud-localds seed.img user-data meta-data
 -device virtio-blk-pci,scsi=off,x-data-plane=on,config-wce=off,bus=pci.0,addr=0x6,drive=drive-virtio-disk1,id=virtio-disk1
 ```
 
-
-
+之后，通过常规步骤启动虚拟机即可。
 
 
