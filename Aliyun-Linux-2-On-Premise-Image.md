@@ -1,6 +1,6 @@
 # 1. 下载镜像
 
-当前我们只支持 KVM 虚拟机镜像，我们提供了 qcow2 格式的镜像，点击[此处](https://alinux2.oss-cn-hangzhou.aliyuncs.com/aliyun-2.1903-x64-20G-alibase-20190507.onprem.qcow2)下载。
+当前我们只支持 KVM 虚拟机镜像，我们提供了 qcow2 格式的镜像，点击[此处](https://alinux2.oss-cn-hangzhou.aliyuncs.com/aliyun_2_1903_64_20G_alibase_20190619.onprem.qcow2)下载。
 
 # 2. 准备 seed.img
 
