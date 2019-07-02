@@ -4,17 +4,6 @@
 - 2. 准备 seed.img
 - 3. 启动虚拟机
 
-## Step 1: Download the Alibaba Cloud Linux 2 VM Image
-
-Currently the image is available for QEMU/KVM virtualization platform only, the image format is `qcow2`, and `virtio` drivers are used in guest operating system.
-
-| File | SHA256SUM |
-|------|-----------|
-| [seed.img](https://alinux2.oss-cn-hangzhou.aliyuncs.com/seed.img) | 7fd5c245c2daef9454b98b251215f5f667d415d5759389f12d0de77d15225586 |
-| [aliyun_2_1903_64_20G_alibase_20190619.onprem.qcow2](https://alinux2.oss-cn-hangzhou.aliyuncs.com/aliyun_2_1903_64_20G_alibase_20190619.onprem.qcow2) | 1e0d7620fc34f928666ce945f2da9583b126a40638b20b79c7c17142aefcb638 |
-
-
-
 # 1. 下载镜像
 
 当前我们只支持 QEMU/KVM 虚拟化技术的 KVM 镜像，镜像格式为 `qcow2` 格式，虚拟机系统使用的驱动为 `virtio` 驱动。
