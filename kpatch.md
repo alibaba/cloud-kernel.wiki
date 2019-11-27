@@ -73,7 +73,11 @@ index edda898..8a4a686 100644
 cd kpatch
 export VRDA=$(uname -r)
 export SourceDir=$(ls -d ~/rpmbuild/BUILD/kernel-${VRDA/-*/}/linux-*)
-./kpatch-build/kpatch-build -v /usr/lib/debug/usr/lib/modules/$(uname -r)/vmlinux meminfo.patch -s $SourceDir -t vmlinux -j$(getconf _NPROCESSORS_ONLN) #meminfo.patch 是前面一步里的补丁文件
+./kpatch-build/kpatch-build -v /usr/lib/debug/usr/lib/modules/$(uname -r)/vmlinux \
+    meminfo.patch \
+    -s $SourceDir \
+    -t vmlinux \
+    -j$(getconf _NPROCESSORS_ONLN) #meminfo.patch 是前面一步里的补丁文件
 ```
 
 执行完毕后如果顺利，会在当前目录下产生 `livepatch-meminfo.ko` 文件
