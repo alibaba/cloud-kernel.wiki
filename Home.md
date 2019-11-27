@@ -5,6 +5,7 @@ Products
 Features
 --------
 + [Kernel Cgroup Writeback cgroup-v1 interface (CHS)](cgroup-writeback-v1-interface)
++ [Kpatch (CHS)](kpatch)
 
 Kbase
 -----
