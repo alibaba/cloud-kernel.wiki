@@ -16,12 +16,13 @@ sudo yum install -y kpatch pesign zlib-devel \
   binutils-devel newt-devel python-devel perl-ExtUtils-Embed \
   audit-libs audit-libs-devel numactl-devel pciutils-devel bison patchutils \
   kernel-devel-$(uname -r) # 安装依赖工具
-sudo yum-builddep kernel-$(uname -r) # 检查 build 内核的时候的依赖
+sudo yum-builddep -y kernel-$(uname -r) # 检查 build 内核的时候的依赖
 ```
 
 ## 1.3 安装 kpatch-build
-要想制作热补丁，需要用到一个还没有放进 YUM 源的工具 `kpatch-build`，需要从 [GitHub 上](https://github.com/dynup/kpatch)获取源码。假设系统中已经安装 Git 工具，运行下列命令获取代码，并进行编译：
+要想制作热补丁，需要用到一个还没有放进 YUM 源的工具 `kpatch-build`，需要从 [GitHub 上](https://github.com/dynup/kpatch)获取源码。运行下列命令获取代码，并进行编译：
 ```shell
+sudo yum install -y git
 git clone https://github.com/dynup/kpatch.git
 cd kpatch
 make
@@ -42,7 +43,7 @@ rpmbuild --without debug \
 export SourceDir=$(ls -d ~/rpmbuild/BUILD/kernel-${VRDA/-*/}/linux-*)
 cp ~/rpmbuild/SOURCES/modsign_alinux.pem $SourceDir/certs
 cp ~/rpmbuild/SOURCES/x509.genkey $SourceDir/certs
-sed -i \"s/CONFIG_LOCALVERSION=.*/CONFIG_LOCALVERSION=\\\"${VRDA/*-/-}\\\"/\" $SourceDir/.config
+sed -i "s/CONFIG_LOCALVERSION=.*/CONFIG_LOCALVERSION=\"${VRDA/*-/-}\"/" $SourceDir/.config
 ```
 
 # 2. 准备需要进行热补丁的补丁文件
