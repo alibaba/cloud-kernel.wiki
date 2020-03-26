@@ -13,7 +13,7 @@
 + [zh], [en]
 
 ### Sub-topics
-+ 《On-premise Images》 [zh](https://help.aliyun.com/document_detail/155430.html), [en]()
++ On-premise Images: [zh](https://help.aliyun.com/document_detail/155430.html), [en]()
 
 ## Features
 ### Distro
