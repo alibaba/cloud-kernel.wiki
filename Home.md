@@ -1,22 +1,19 @@
 Alibaba Cloud Linux 2 Documentations
 ====================================
 
-1. Release Notes
-----------------
+## 1. Release Notes
 + `Release Note`: [zh](https://help.aliyun.com/document_detail/111881.html), [en]
 + `ECS Image Changelog`: [zh](https://help.aliyun.com/document_detail/154951.html), [en]()
 + `FAQ`: [zh](https://help.aliyun.com/document_detail/156214.html), [en]
 + `Known Issues`: [zh](https://help.aliyun.com/document_detail/154953.html), [en]
 
-2. User Guide
--------------
+## 2. User Guide
 + [zh], [en]
 
 ### Sub-topics
 + `On-premise Images`: [zh](https://help.aliyun.com/document_detail/155430.html), [en]()
 
-3. Features
---------
+## 3. Features
 ### Distro
 ### Kernel
 #### Scheduler & CPU
@@ -34,10 +31,8 @@ Alibaba Cloud Linux 2 Documentations
   + `blkio`: __iocost & cgroup-v1 interface support__: [zh](https://help.aliyun.com/document_detail/155863.html), [en]
   + `psi`: __psi & cgroup-v1 support__: [zh](https://help.aliyun.com/document_detail/155464.html), [en]
 
-5. Performance Tuning Guide
----------------------------
+## 4. Performance Tuning Guide
 + TBF
 
-6. Knowledge Base
------------------
+## 5. Knowledge Base
 + [zh](https://help.aliyun.com/document_detail/154996.html), [en]()
